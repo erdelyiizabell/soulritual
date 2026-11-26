@@ -445,6 +445,7 @@ function Header() {
   const [open, setOpen] = useState(false);
   const nav = [
     ["Bemutatkozás", "#about"],
+    ["Meditáció", "#meditacio"],
     ["Események", "#events"],
     ["Munkafüzetek", "#webshop-promo"],
     ["Szolgáltatások", "#services"],
@@ -682,22 +683,39 @@ function About() {
             </h2>
             <div className="mt-8 space-y-5 text-base leading-relaxed text-earth/80 sm:text-lg">
               <p>
-                Építőmérnökként éveken át nagy projekteken dolgoztam, miközben több mint tíz éve a
-                jóga, a meditáció és az önismeret is meghatározó része az életemnek.
+                16 éves voltam, amikor a kezembe került egy agykontroll könyv, és elkezdtem
+                meditálni. Ez a könyv indított el az önismeret útján, amely azóta — mikor milyen
+                formában —, de végig az életem része maradt, majd évek múlva a jóga és a mélyebb
+                belső munka is az életem részévé vált.
               </p>
               <p>
-                A Soul Ritual azért született, hogy létrehozzak egy elfogadó és biztonságos teret —
-                legyen szó az otthon feldolgozható önismereti munkafüzetekről, a budapesti
-                workshopokról, a kis létszámú jógáról vagy a személyes konzultációkról —, ahol
-                megpihenhetsz, ráláthatsz a hozott mintáidra, és újra kapcsolódhatsz önmagadhoz.
+                Saját bőrömön tapasztaltam meg, milyen a feszített, teljesítményorientált
+                hétköznapokból megérkezni önmagunkhoz, rálátni a hozott családi mintákra, és
+                megtanulni szelíden, mégis határozottan meghúzni a saját határainkat.
+              </p>
+              <p>
+                A Soul Ritual azért született, hogy mindazt, ami nekem ezen az úton valódi
+                kapaszkodót adott — az otthon feldolgozható önismereti munkafüzeteken, a
+                workshopokon, a jógán és az egyéni beszélgetéseken keresztül —, most egy elfogadó,
+                biztonságos térben veled is megosszam.
               </p>
               <p className="text-earth/65 italic font-display text-xl">
                 „Nem egy tanárt kapsz, hanem egy társat az úton — aki maga is jár rajta.”
               </p>
             </div>
-            <div className="mt-10 flex items-center gap-4">
-              <div className="hairline max-w-[80px]" />
-              <span className="font-display text-lg italic text-gold">— Erdélyi Izabella</span>
+            <div className="mt-10 flex flex-wrap items-center justify-between gap-4">
+              <div className="flex items-center gap-4">
+                <div className="hairline max-w-[80px]" />
+                <span className="font-display text-lg italic text-gold">— Erdélyi Izabella</span>
+              </div>
+              <a
+                href="#meditacio"
+                className="inline-flex items-center gap-2 rounded-full border border-gold/45 bg-gold/10 px-5 py-2.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-earth transition hover:bg-gold hover:text-cream"
+              >
+                <Sparkles className="h-3.5 w-3.5 text-gold" />
+                <span>Hallgasd meg a vezetett meditációmat</span>
+                <ArrowRight className="h-3.5 w-3.5" />
+              </a>
             </div>
           </div>
         </div>
@@ -724,6 +742,77 @@ function About() {
               alt="Izabella — Kapcsolódás és személyes figyelem"
               className="aspect-square w-full object-cover transition duration-700 group-hover:scale-105"
             />
+          </div>
+        </div>
+
+        {/* ── Ingyenes Vezetett Meditáció ("Lélegezz és légy jelen") Kiemelt Kártya ── */}
+        <div
+          id="meditacio"
+          data-reveal
+          className="mt-16 overflow-hidden rounded-3xl border-2 border-gold/45 bg-gradient-to-br from-earth via-earth to-earth/95 p-7 text-cream shadow-2xl sm:p-10 lg:p-12"
+        >
+          <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-6 space-y-4">
+              <div className="flex flex-wrap items-center gap-2.5">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-gold px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-cream shadow">
+                  <Sparkles className="h-3 w-3" />
+                  <span>Ajándék vezetett meditáció · 0 Ft</span>
+                </span>
+                <span className="rounded-full border border-gold-soft/40 bg-white/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-gold-soft">
+                  🎧 Saját hangomon · Azonnali lejátszás
+                </span>
+              </div>
+
+              <h3 className="font-display text-3xl leading-snug text-cream sm:text-4xl lg:text-5xl">
+                Lélegezz, és <em className="italic text-gold-soft">légy jelen</em>.
+              </h3>
+
+              <p className="text-sm sm:text-base leading-relaxed text-cream/85">
+                Mikor engedted meg magadnak utoljára, hogy néhány percre megállj, és ne kelljen
+                semmit megoldanod? Csukd be a szemed, indítsd el a felvételt, és engedd, hogy
+                finoman visszavezessem a figyelmedet a légzésedhez és a saját belső biztonságodhoz.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-3 pt-2">
+                <a
+                  href="https://soundcloud.com/izabella-erdelyi/lelegezz-es-legy-jelen"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-cream shadow-md transition hover:bg-cream hover:text-earth"
+                >
+                  <span>Megnyitás SoundCloudon</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+                <a
+                  href="#iranytu"
+                  className="inline-flex items-center gap-2 rounded-full border border-gold-soft/40 bg-white/5 px-5 py-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-gold-soft transition hover:bg-white/15 hover:text-cream"
+                >
+                  <span>Tovább az Önismereti Iránytűhöz</span>
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </a>
+              </div>
+            </div>
+
+            <div className="lg:col-span-6">
+              <div className="overflow-hidden rounded-2xl border border-gold/40 bg-cream p-3 shadow-xl">
+                <iframe
+                  title="Erdélyi Izabella — Lélegezz és légy jelen (Vezetett meditáció)"
+                  width="100%"
+                  height="166"
+                  scrolling="no"
+                  frameBorder="no"
+                  allow="autoplay"
+                  src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/izabella-erdelyi/lelegezz-es-legy-jelen&color=%23b58e58&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"
+                  className="w-full rounded-xl"
+                />
+                <div className="mt-2.5 flex items-center justify-between px-2 text-[11px] text-earth/70">
+                  <span className="font-medium text-earth">
+                    ✦ Kattints a narancs-arany Play gombra a lejátszáshoz
+                  </span>
+                  <span className="italic font-display text-gold">Soul Ritual · Audio</span>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
