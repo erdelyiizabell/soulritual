@@ -16,7 +16,7 @@ import {
 
 import logoUrl from "@/assets/soul-ritual-logo-transparent.png";
 import workbookCover from "@/assets/munkafuzet-hatarok.jpg";
-import kezTermeszet from "@/assets/kez-termeszet.jpg";
+import izabellaPortrait from "@/assets/izabella-portrait.jpg";
 
 // ─── Stripe konfiguráció a munkafüzethez ─────────────────────────────────────
 const STRIPE_PUBLISHABLE_KEY =
@@ -459,7 +459,7 @@ export default function Workbook() {
           <div className="mx-auto grid max-w-5xl items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <img
-                src={kezTermeszet}
+                src={izabellaPortrait}
                 alt="Erdélyi Izabella — Soul Ritual"
                 className="aspect-[4/5] w-full rounded-2xl object-cover shadow-md"
               />
