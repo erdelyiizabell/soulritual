@@ -513,15 +513,14 @@ export default function SelfDiscoveryCompass() {
                       <span>Megnézem a 2 az 1-ben Csomagot</span>
                       <ArrowRight className="h-4 w-4" />
                     </Link>
-                    <a
-                      href="/downloads/Soul_Ritual_Onreflexios_Izelito.pdf"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center justify-center gap-2 rounded-full border border-earth/25 bg-cream px-5 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-earth transition hover:border-gold hover:text-gold"
+                    <button
+                      type="button"
+                      onClick={() => window.dispatchEvent(new CustomEvent("open-lead-magnet"))}
+                      className="inline-flex items-center justify-center gap-2 rounded-full border border-earth/25 bg-cream px-5 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-earth transition hover:border-gold hover:text-gold cursor-pointer"
                     >
                       <Download className="h-4 w-4 text-gold" />
-                      <span>Ingyenes 4 oldalas PDF ízelítő</span>
-                    </a>
+                      <span>Kérem az ingyenes 4 oldalas PDF ízelítőt</span>
+                    </button>
                   </div>
                 </div>
               </div>

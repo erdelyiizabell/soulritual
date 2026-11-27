@@ -43,6 +43,12 @@ export default function ExitIntentModal() {
   const [done, setDone] = useState(false);
 
   useEffect(() => {
+    const handleCustomOpen = () => setIsOpen(true);
+    window.addEventListener("open-lead-magnet", handleCustomOpen);
+    return () => window.removeEventListener("open-lead-magnet", handleCustomOpen);
+  }, []);
+
+  useEffect(() => {
     if (getSavedLead() || sessionStorage.getItem(DISMISSED_SESSION_KEY)) return;
 
     let triggered = false;

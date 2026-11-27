@@ -191,6 +191,16 @@ export default function Webshop() {
               tempódban, biztonságos keretek között fedezheted fel a határaidat, a kapcsolati
               mintáidat és a belső válaszaidat.
             </p>
+            <div className="mt-7 flex justify-center">
+              <button
+                type="button"
+                onClick={() => window.dispatchEvent(new CustomEvent("open-lead-magnet"))}
+                className="inline-flex items-center gap-2.5 rounded-full border-2 border-gold bg-linen px-7 py-3.5 text-xs font-semibold uppercase tracking-[0.18em] text-earth shadow-md transition hover:bg-gold hover:text-cream cursor-pointer"
+              >
+                <Download className="h-4 w-4 text-gold" />
+                <span>Kérem az ingyenes 4 oldalas PDF betekintőt (+ 2 000 Ft kupon)</span>
+              </button>
+            </div>
           </div>
         </section>
 
