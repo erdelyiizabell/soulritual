@@ -9,6 +9,7 @@ import RelationshipWorkbook from "./pages/RelationshipWorkbook";
 import FeedbackAndConsult from "./pages/FeedbackAndConsult";
 import NotFound from "./pages/NotFound";
 import ExitIntentModal from "./components/ExitIntentModal";
+import LiveEventPopup from "./components/LiveEventPopup";
 import "./styles.css";
 
 declare global {
@@ -35,6 +36,7 @@ createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <BrowserRouter>
       <AnalyticsTracker />
+      <LiveEventPopup />
       <ExitIntentModal />
       <Routes>
         <Route path="/" element={<Index />} />
