@@ -1050,7 +1050,7 @@ function Events() {
           </p>
         </div>
 
-        {/* ── Kiemelt Workshop + Videó Szekció (Nov. 21.) ── */}
+        {/* ── Kiemelt Esemény: Mentális Reset (Nov. 28., szombat 17:00–19:00) ── */}
         <div className="mt-14 overflow-hidden rounded-3xl border-2 border-gold/45 bg-cream shadow-xl">
           <div className="grid lg:grid-cols-12">
             {/* Left: Video Player (protected against pop-out & download) */}
@@ -1060,7 +1060,7 @@ function Events() {
             >
               <iframe
                 src="https://drive.google.com/file/d/1OEjJIxJHoeKQXsKIvireLRqqvu7K-URR/preview"
-                title="Ki vagyok a hozott mintáimon túl? — Workshop videó"
+                title="Soul Ritual — Vezetett önismereti programok"
                 sandbox="allow-scripts allow-same-origin"
                 allow="autoplay; encrypted-media; fullscreen"
                 allowFullScreen
@@ -1083,88 +1083,82 @@ function Events() {
               </div>
             </div>
 
-            {/* Right: Workshop Details & Early Bird Pricing */}
+            {/* Right: Mentális Reset Workshop Details */}
             <div className="flex flex-col justify-between p-7 sm:p-10 lg:col-span-7 space-y-6">
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center gap-2.5">
                   <span className="rounded-full bg-gold px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-cream shadow">
-                    ✦ Kiemelt Workshop · 2026. november 21. (szombat)
+                    ✦ Kiemelt Este · 2026. november 28. (szombat) · 17:00–19:00
                   </span>
                   <span className="rounded-full border border-gold/40 bg-gold/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-earth">
-                    🎁 Ajándék önismereti munkafüzettel
+                    🧘 Mentális Reset · 2 óra valódi csend
                   </span>
                 </div>
 
                 <h3 className="font-display text-3xl leading-snug text-earth sm:text-4xl">
-                  Ki vagyok a hozott <em className="italic text-gold">mintáimon túl?</em>
+                  Csendesítsd le a <em className="italic text-gold">fejedben lévő zajt</em>
                 </h3>
                 <p className="font-display text-base italic text-earth/75">
-                  Transzgenerációs női önismereti workshop · Studio Passion Budapest (9:00–11:45,
-                  érkezés 8:45-től)
+                  Vezetett stresszoldó és önismereti este · Passion Stúdió Budapest (1097 Budapest,
+                  Vaskapu utca 26.)
                 </p>
 
                 <p className="text-sm leading-relaxed text-earth/80">
-                  Lehet, hogy sokszor nem is a saját döntéseid szerint éled az életed? Mindig te
-                  alkalmazkodsz, nehéz nemet mondanod, vagy ugyanazokat a párkapcsolati helyzeteket
-                  ismétled? Ezen a délelőttön biztonságos, megtartó női körben nézünk rá a hozott
-                  családi mintákra, a női szerepekre és a saját belső erődre.
+                  Érezted már, hogy a stressz nem csak a fejedben van, hanem szó szerint beállt tőle
+                  a vállad, a nyakad és a gyomrod? Gyere el egy 2 órás, mély idegrendszeri
+                  lelassulásra, ahol biztonságos, nyugodt környezetben teheted le a napi terheket —
+                  előképzettség és beszélgetési kényszer nélkül, csak magadra figyelve.
                 </p>
 
-                {/* Early bird price tiers */}
+                {/* Program pillars */}
                 <div className="rounded-2xl border border-gold/30 bg-linen p-4 sm:p-5 space-y-2.5">
                   <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold">
-                    🎟️ Sávos jegyárak — minél előbb jelentkezel, annál kedvezőbb:
+                    🌸 Hogyan épül fel az este?
                   </p>
-                  <div className="grid gap-2 sm:grid-cols-3 text-xs">
-                    <div className="rounded-xl border-2 border-gold bg-cream p-3">
-                      <span className="block font-semibold text-gold uppercase tracking-wider text-[10px]">
-                        1. sáv · Early bird
+                  <ul className="space-y-2 text-xs sm:text-sm text-earth/85">
+                    <li className="flex items-start gap-2.5">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+                      <span>
+                        <strong>Megérkezés és testi feszültségoldás:</strong> Fekvő helyzetben, lágy
+                        vezetett mélyrelaxációval engedjük el a hétköznapi terheket.
                       </span>
-                      <span className="mt-0.5 block font-display text-xl font-bold text-earth">
-                        3 890 Ft
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+                      <span>
+                        <strong>Idegrendszeri lecsendesítés légzéssel:</strong> Egyszerű, hazavihető
+                        5 perces légzéstechnikák a túlgondolás leállítására.
                       </span>
-                      <span className="text-[11px] text-earth/65">Nov. 11. éjfélig</span>
-                    </div>
-                    <div className="rounded-xl border border-earth/15 bg-cream/70 p-3">
-                      <span className="block font-semibold text-earth/60 uppercase tracking-wider text-[10px]">
-                        2. sáv · Nov. 12-től
+                    </li>
+                    <li className="flex items-start gap-2.5">
+                      <Check className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
+                      <span>
+                        <strong>Csendes önismereti elmélyülés:</strong> Irányított kérdések és
+                        saját belső üzenet megtalálása a füzetedben — megosztási kényszer nélkül.
                       </span>
-                      <span className="mt-0.5 block font-display text-xl font-semibold text-earth">
-                        4 890 Ft
-                      </span>
-                      <span className="text-[11px] text-earth/60">Nov. 12. 00:00-tól</span>
-                    </div>
-                    <div className="rounded-xl border border-earth/15 bg-cream/70 p-3">
-                      <span className="block font-semibold text-earth/60 uppercase tracking-wider text-[10px]">
-                        3. sáv · Nov. 18-tól
-                      </span>
-                      <span className="mt-0.5 block font-display text-xl font-semibold text-earth">
-                        5 890 Ft
-                      </span>
-                      <span className="text-[11px] text-earth/60">Nov. 18. 00:00-tól</span>
-                    </div>
-                  </div>
+                    </li>
+                  </ul>
                 </div>
               </div>
 
               <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-2">
                 <a
-                  href="https://pontte.hu/esemeny/ki-vagyok-a-hozott-mintaimon-tul"
+                  href="https://pontte.hu/esemeny/csendesitsd-le-a-fejedben-levo-zajt"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex flex-1 items-center justify-center gap-2 rounded-full bg-earth px-7 py-4 text-xs font-semibold uppercase tracking-[0.2em] text-cream shadow-md transition hover:bg-gold"
                 >
-                  <span>Jegyvásárlás most (3 890 Ft-tól)</span>
+                  <span>Helyfoglalás & Jegyvásárlás</span>
                   <ArrowUpRight className="h-4 w-4" />
                 </a>
                 <a
-                  href="https://www.facebook.com/events/4199945080308957/"
+                  href="https://maps.app.goo.gl/buZzYDk8oRtWMhFH8"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-earth/25 bg-linen px-6 py-4 text-xs font-semibold uppercase tracking-[0.18em] text-earth transition hover:border-gold hover:text-gold"
                 >
-                  <span>Facebook esemény</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" />
+                  <MapPin className="h-3.5 w-3.5 text-gold" />
+                  <span>Térkép megnyitása</span>
                 </a>
               </div>
             </div>
