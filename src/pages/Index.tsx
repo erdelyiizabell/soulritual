@@ -647,19 +647,29 @@ function Hero() {
             <ArrowRight className="h-3.5 w-3.5 text-gold-soft" />
           </Link>
         </div>
-        <button
-          type="button"
-          onClick={() => window.dispatchEvent(new CustomEvent("open-lead-magnet"))}
-          className="fade-up mt-5 inline-flex items-center gap-2 rounded-full border border-cream/30 bg-earth/50 backdrop-blur-sm px-5 py-2.5 text-[11px] font-medium tracking-[0.18em] uppercase text-gold-soft transition hover:bg-gold hover:text-cream cursor-pointer"
+        <div
+          className="fade-up mt-5 flex flex-wrap items-center justify-center gap-3"
           style={{ animationDelay: "0.9s" }}
         >
-          <Sparkles className="h-3.5 w-3.5" />
-          <span>Kérem az ingyenes 4 oldalas PDF betekintőt</span>
-        </button>
+          <a
+            href="#meditacio"
+            className="inline-flex items-center gap-2 rounded-full border border-gold-soft/60 bg-gold/25 backdrop-blur-sm px-5 py-2.5 text-[11px] font-medium tracking-[0.18em] uppercase text-cream transition hover:bg-gold hover:text-cream"
+          >
+            <span>🎧 Hallgasd meg a hangom · Vezetett meditáció</span>
+          </a>
+          <button
+            type="button"
+            onClick={() => window.dispatchEvent(new CustomEvent("open-lead-magnet"))}
+            className="inline-flex items-center gap-2 rounded-full border border-cream/30 bg-earth/50 backdrop-blur-sm px-5 py-2.5 text-[11px] font-medium tracking-[0.18em] uppercase text-gold-soft transition hover:bg-gold hover:text-cream cursor-pointer"
+          >
+            <Sparkles className="h-3.5 w-3.5" />
+            <span>Kérem az ingyenes 4 oldalas PDF betekintőt</span>
+          </button>
+        </div>
       </div>
 
       <a
-        href="#about"
+        href="#meditacio"
         aria-label="Tovább"
         className="absolute bottom-8 left-1/2 z-10 flex -translate-x-1/2 flex-col items-center gap-2 text-cream/70"
       >
@@ -670,9 +680,86 @@ function Hero() {
   );
 }
 
+function GuidedMeditation() {
+  return (
+    <section id="meditacio" className="relative bg-cream px-6 pt-16 pb-10 lg:pt-24 lg:pb-12">
+      <div className="mx-auto max-w-6xl">
+        <div
+          data-reveal
+          className="overflow-hidden rounded-3xl border-2 border-gold/45 bg-gradient-to-br from-earth via-earth to-earth/95 p-7 text-cream shadow-2xl sm:p-10 lg:p-12"
+        >
+          <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
+            <div className="lg:col-span-6 space-y-4">
+              <div className="flex flex-wrap items-center gap-2.5">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-gold px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-cream shadow">
+                  <Sparkles className="h-3 w-3" />
+                  <span>Ajándék vezetett meditáció · 0 Ft</span>
+                </span>
+                <span className="rounded-full border border-gold-soft/40 bg-white/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-gold-soft">
+                  🎧 Saját hangomon · Azonnali lejátszás
+                </span>
+              </div>
+
+              <h2 className="font-display text-3xl leading-snug text-cream sm:text-4xl lg:text-5xl">
+                Lélegezz, és <em className="italic text-gold-soft">légy jelen</em>.
+              </h2>
+
+              <p className="text-sm sm:text-base leading-relaxed text-cream/85">
+                Mikor engedted meg magadnak utoljára, hogy néhány percre megállj, és ne kelljen
+                semmit megoldanod? Csukd be a szemed, indítsd el a felvételt, és engedd, hogy
+                finoman visszavezessem a figyelmedet a légzésedhez és a saját belső biztonságodhoz.
+              </p>
+
+              <div className="flex flex-wrap items-center gap-3 pt-2">
+                <a
+                  href="https://soundcloud.com/izabella-erdelyi/lelegezz-es-legy-jelen"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-cream shadow-md transition hover:bg-cream hover:text-earth"
+                >
+                  <span>Megnyitás SoundCloudon</span>
+                  <ArrowUpRight className="h-3.5 w-3.5" />
+                </a>
+                <a
+                  href="#about"
+                  className="inline-flex items-center gap-2 rounded-full border border-gold-soft/40 bg-white/5 px-5 py-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-gold-soft transition hover:bg-white/15 hover:text-cream"
+                >
+                  <span>Ismerj meg közelebbről</span>
+                  <ArrowRight className="h-3.5 w-3.5" />
+                </a>
+              </div>
+            </div>
+
+            <div className="lg:col-span-6">
+              <div className="overflow-hidden rounded-2xl border border-gold/40 bg-cream p-3 shadow-xl">
+                <iframe
+                  title="Erdélyi Izabella — Lélegezz és légy jelen (Vezetett meditáció)"
+                  width="100%"
+                  height="166"
+                  scrolling="no"
+                  frameBorder="no"
+                  allow="autoplay"
+                  src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/izabella-erdelyi/lelegezz-es-legy-jelen&color=%23b58e58&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"
+                  className="w-full rounded-xl"
+                />
+                <div className="mt-2.5 flex items-center justify-between px-2 text-[11px] text-earth/70">
+                  <span className="font-medium text-earth">
+                    ✦ Kattints a narancs-arany Play gombra a lejátszáshoz
+                  </span>
+                  <span className="italic font-display text-gold">Soul Ritual · Audio</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function About() {
   return (
-    <section id="about" className="relative bg-cream px-6 py-28 lg:py-36">
+    <section id="about" className="relative bg-cream px-6 py-20 lg:py-28">
       <div className="mx-auto max-w-6xl">
         <div className="grid gap-14 lg:grid-cols-12 lg:gap-20 lg:items-center">
           <div className="lg:col-span-5" data-reveal>
@@ -751,77 +838,6 @@ function About() {
               alt="Izabella — Kapcsolódás és személyes figyelem"
               className="aspect-square w-full object-cover transition duration-700 group-hover:scale-105"
             />
-          </div>
-        </div>
-
-        {/* ── Ingyenes Vezetett Meditáció ("Lélegezz és légy jelen") Kiemelt Kártya ── */}
-        <div
-          id="meditacio"
-          data-reveal
-          className="mt-16 overflow-hidden rounded-3xl border-2 border-gold/45 bg-gradient-to-br from-earth via-earth to-earth/95 p-7 text-cream shadow-2xl sm:p-10 lg:p-12"
-        >
-          <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
-            <div className="lg:col-span-6 space-y-4">
-              <div className="flex flex-wrap items-center gap-2.5">
-                <span className="inline-flex items-center gap-1.5 rounded-full bg-gold px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-cream shadow">
-                  <Sparkles className="h-3 w-3" />
-                  <span>Ajándék vezetett meditáció · 0 Ft</span>
-                </span>
-                <span className="rounded-full border border-gold-soft/40 bg-white/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-widest text-gold-soft">
-                  🎧 Saját hangomon · Azonnali lejátszás
-                </span>
-              </div>
-
-              <h3 className="font-display text-3xl leading-snug text-cream sm:text-4xl lg:text-5xl">
-                Lélegezz, és <em className="italic text-gold-soft">légy jelen</em>.
-              </h3>
-
-              <p className="text-sm sm:text-base leading-relaxed text-cream/85">
-                Mikor engedted meg magadnak utoljára, hogy néhány percre megállj, és ne kelljen
-                semmit megoldanod? Csukd be a szemed, indítsd el a felvételt, és engedd, hogy
-                finoman visszavezessem a figyelmedet a légzésedhez és a saját belső biztonságodhoz.
-              </p>
-
-              <div className="flex flex-wrap items-center gap-3 pt-2">
-                <a
-                  href="https://soundcloud.com/izabella-erdelyi/lelegezz-es-legy-jelen"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-cream shadow-md transition hover:bg-cream hover:text-earth"
-                >
-                  <span>Megnyitás SoundCloudon</span>
-                  <ArrowUpRight className="h-3.5 w-3.5" />
-                </a>
-                <a
-                  href="#iranytu"
-                  className="inline-flex items-center gap-2 rounded-full border border-gold-soft/40 bg-white/5 px-5 py-3 text-[11px] font-semibold uppercase tracking-[0.18em] text-gold-soft transition hover:bg-white/15 hover:text-cream"
-                >
-                  <span>Tovább az Önismereti Iránytűhöz</span>
-                  <ArrowRight className="h-3.5 w-3.5" />
-                </a>
-              </div>
-            </div>
-
-            <div className="lg:col-span-6">
-              <div className="overflow-hidden rounded-2xl border border-gold/40 bg-cream p-3 shadow-xl">
-                <iframe
-                  title="Erdélyi Izabella — Lélegezz és légy jelen (Vezetett meditáció)"
-                  width="100%"
-                  height="166"
-                  scrolling="no"
-                  frameBorder="no"
-                  allow="autoplay"
-                  src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/izabella-erdelyi/lelegezz-es-legy-jelen&color=%23b58e58&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&show_teaser=false"
-                  className="w-full rounded-xl"
-                />
-                <div className="mt-2.5 flex items-center justify-between px-2 text-[11px] text-earth/70">
-                  <span className="font-medium text-earth">
-                    ✦ Kattints a narancs-arany Play gombra a lejátszáshoz
-                  </span>
-                  <span className="italic font-display text-gold">Soul Ritual · Audio</span>
-                </div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -1050,41 +1066,10 @@ function Events() {
           </p>
         </div>
 
-        {/* ── Kiemelt Esemény: Mentális Reset (Nov. 28., szombat 17:00–19:00) ── */}
-        <div className="mt-14 overflow-hidden rounded-3xl border-2 border-gold/45 bg-cream shadow-xl">
-          <div className="grid lg:grid-cols-12">
-            {/* Left: Video Player (protected against pop-out & download) */}
-            <div
-              onContextMenu={(e) => e.preventDefault()}
-              className="relative bg-earth/95 lg:col-span-5 flex flex-col justify-center min-h-[360px] sm:min-h-[440px] select-none overflow-hidden"
-            >
-              <iframe
-                src="https://drive.google.com/file/d/1OEjJIxJHoeKQXsKIvireLRqqvu7K-URR/preview"
-                title="Soul Ritual — Vezetett önismereti programok"
-                sandbox="allow-scripts allow-same-origin"
-                allow="autoplay; encrypted-media; fullscreen"
-                allowFullScreen
-                className="h-full w-full min-h-[360px] sm:min-h-[440px] border-0"
-              />
-              {/* Top-right shield blocking the Google Drive "open in new tab / download" pop-out icon */}
-              <div
-                aria-hidden="true"
-                onClick={(e) => {
-                  e.preventDefault();
-                  e.stopPropagation();
-                }}
-                onContextMenu={(e) => e.preventDefault()}
-                className="absolute top-0 right-0 z-20 flex h-16 w-24 items-start justify-end p-3 cursor-default"
-                title="Soul Ritual"
-              >
-                <span className="rounded-full bg-earth/90 backdrop-blur-sm border border-gold/40 px-3 py-1.5 text-[9px] font-semibold uppercase tracking-[0.2em] text-cream shadow-md">
-                  ✦ Soul Ritual
-                </span>
-              </div>
-            </div>
-
-            {/* Right: Mentális Reset Workshop Details */}
-            <div className="flex flex-col justify-between p-7 sm:p-10 lg:col-span-7 space-y-6">
+        {/* ── Kiemelt Esemény: Mentális Reset (Nov. 28., szombat 17:00–19:00 — automatikusan eltűnik az esemény után) ── */}
+        {new Date() < new Date("2026-11-28T19:00:00+01:00") && (
+          <div className="mt-14 overflow-hidden rounded-3xl border-2 border-gold/45 bg-cream shadow-xl">
+            <div className="flex flex-col justify-between p-7 sm:p-10 lg:p-12 space-y-6">
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center gap-2.5">
                   <span className="rounded-full bg-gold px-3.5 py-1 text-[10px] font-semibold uppercase tracking-[0.2em] text-cream shadow">
@@ -1103,7 +1088,7 @@ function Events() {
                   Vaskapu utca 26.)
                 </p>
 
-                <p className="text-sm leading-relaxed text-earth/80">
+                <p className="text-sm leading-relaxed text-earth/80 max-w-3xl">
                   Érezted már, hogy a stressz nem csak a fejedben van, hanem szó szerint beállt tőle
                   a vállad, a nyakad és a gyomrod? Gyere el egy 2 órás, mély idegrendszeri
                   lelassulásra, ahol biztonságos, nyugodt környezetben teheted le a napi terheket —
@@ -1115,7 +1100,7 @@ function Events() {
                   <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-gold">
                     🌸 Hogyan épül fel az este?
                   </p>
-                  <ul className="space-y-2 text-xs sm:text-sm text-earth/85">
+                  <ul className="grid gap-3 sm:grid-cols-3 text-xs sm:text-sm text-earth/85 pt-1">
                     <li className="flex items-start gap-2.5">
                       <Check className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
                       <span>
@@ -1163,7 +1148,7 @@ function Events() {
               </div>
             </div>
           </div>
-        </div>
+        )}
 
         <div className="mt-14">
           <p className="eyebrow mb-6">Rendszeres heti jógaórák</p>
@@ -1867,6 +1852,7 @@ export default function Index() {
       <Header />
       <main>
         <Hero />
+        <GuidedMeditation />
         <About />
         <Events />
         <SelfDiscoveryCompass />
